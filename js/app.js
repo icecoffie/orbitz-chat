@@ -48,7 +48,7 @@ users.on('child_added', function (snapshot) {
     var user = snapshot.val();
     if (user.name === username) return;
 
-    var userAvatar = (validateEmail(user.name)) ? 'http://www.gravatar.com/avatar/' + md5(user.name.toLowerCase()) : 'img/icon-114.png';
+    var userAvatar = (validateEmail(user.name)) ? 'http://www.gravatar.com/avatar/' + md5(user.name.toLowerCase()) : 'img/poop.png';
     var template = '<li>' +
                       '<a href="#" class="item-link item-content">' +
                         '<div class="item-media"><img src="' + userAvatar + '" width="40"></div>' +
